@@ -1,0 +1,11 @@
+{
+  "name": "dev-deps",
+  "version": "1.0.0",
+  "dependencies": {
+    "alpha": "1.0.0"
+  },
+  "devDependencies": {
+    "beta": "2.0.0",
+    "gamma": "3.0.0"
+  }
+}

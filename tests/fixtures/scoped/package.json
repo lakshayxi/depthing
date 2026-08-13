@@ -1,0 +1,7 @@
+{
+  "name": "scoped",
+  "version": "1.0.0",
+  "dependencies": {
+    "@myorg/utils": "1.0.0"
+  }
+}
